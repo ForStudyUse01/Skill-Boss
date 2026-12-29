@@ -2488,6 +2488,7 @@ endsolid skillboss
 
 ## Good to know
 
+- MIT license, see [LICENSE](LICENSE). Skills listed in the catalog belong to their authors and keep their own licenses.
 - Outside Claude Code, a skill that depends on Claude plugins or connected apps works only as written guidance.
 - The GitHub search needs internet, and Python for the script. Without Python the agent checks files by hand.
 - Tested on Claude: routing choices, failover decisions and one full GitHub search. Not tested inside ChatGPT, Cursor, Antigravity, Grok or v0.
