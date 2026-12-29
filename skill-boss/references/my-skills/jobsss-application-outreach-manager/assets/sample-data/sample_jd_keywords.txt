@@ -1,0 +1,1 @@
+Python, REST APIs, SQL, Git, Kubernetes, Go, GraphQL, AWS

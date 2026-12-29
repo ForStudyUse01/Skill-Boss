@@ -1,0 +1,6 @@
+Software Engineer (Fresher) - Northwind Labs (fictional)
+Location: Bengaluru, India
+
+You will build and maintain REST APIs, write SQL, and work with Git.
+Requirements: Python, REST APIs, SQL, Git.
+Nice to have: Kubernetes, Go, GraphQL, AWS.

@@ -1,0 +1,27 @@
+Company Name,Contact Name,Email,Job Title,Job URL,Location,Website,Notes
+Northwind Labs,,careers@northwindlabs.example,Software Engineer (Fresher),https://northwindlabs.example/jobs/101,"Bengaluru, India",northwindlabs.example,clean careers address
+Orbit Systems Pvt Ltd,,jobs@orbitsystems.example,Graduate Engineer Trainee,https://orbitsystems.example/careers/get,"Pune, India",orbitsystems.example,
+Orbit Systems Pvt Ltd,,jobs@orbitsystems.example,Associate Developer,,"Pune, India",orbitsystems.example,"same email, different role"
+Lumen Analytics,Priya Rao,recruiting@lumenanalytics.example,Data Analyst - Entry Level,,"Mumbai, India",,
+Pixel Forge,,HR@PixelForge.example,Junior Developer,,"Hyderabad, India",pixelforge.example,uppercase email
+Pixel Forge,,hr@pixelforge.example,Junior Developer,,"Hyderabad, India",pixelforge.example,exact duplicate (case differs)
+Quartz Cloud Inc.,,info@quartzcloud.example,Associate Engineer,,"Chennai, India",,generic mailbox
+Delta Works,,noreply@deltaworks.example,Graduate Trainee,,"Delhi, India",,noreply
+Helio Soft,,helio.careers.example,Software Developer,,"Kolkata, India",,missing @
+Mono Tech,,john doe@monotech.example,QA Engineer,,"Jaipur, India",,space in address
+Vertex AI Labs,,careers@@vertexailabs.example,ML Engineer,,"Bengaluru, India",,double @
+Sino Systems,,careers@sinosystems.example,Software Engineer,,"Shanghai, China",,excluded: China
+Hanbit Software,,jobs@hanbit.example,Engineer,,"Pyongyang, North Korea",,excluded: North Korea
+Liberty Apps,,careers@libertyapps.example,SDE I,,"New York, NY, USA",,excluded: United States
+Stateside Data,,jobs@statesidedata.example,Data Engineer,,Remote (US),,excluded: US remote
+Global Remote Co,,careers@globalremote.example,Support Engineer,,Remote,,review: remote
+Harbor Tech,,careers@harbortech.example,Developer,,Hong Kong,,review: user decides
+Multi Loc Co,,careers@multiloc.example,Associate Developer,,"Bengaluru, India; Austin, USA",,review: multi-location
+Gmial Startup,,founder@gmial.com,Engineer,,"Goa, India",,typo domain
+Freebird,,freebirdhr@gmail.com,Trainee,,"Kochi, India",,freemail
+Multi Mail Co,,careers@multimail.example; hr@multimail.example,Software Engineer,,"Noida, India",,two emails in one cell
+Zenith Systems,,jobs@zenith.example,Software Engineer,,,,blank location
+Evil Formula Co,,careers@evilformula.example,"=HYPERLINK(""http://bad.example"",""click"")",,"Gurugram, India",evilformula.example,-cmd|' /C calc'!A0
+Northwind Labs Inc,,hr@northwindlabs.example,Software Engineer (Fresher),,"Bengaluru, India",northwindlabs.example,"duplicate listing, second contact"
+Dragon Soft,,careers@dragonsoft.cn,Engineer,,Singapore,,"cn domain, non-excluded location"
+Mismatch Co,,careers@mismatchco.example,Trainee,,"Indore, India",https://other-site.example,website differs from email domain
