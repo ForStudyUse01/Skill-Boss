@@ -30,7 +30,7 @@ It looks for a skill in this order:
 
 1. Skills already installed in the agent.
 2. The skills bundled in `skill-boss/references/my-skills/`.
-3. The catalog of 676 others, read from GitHub at a fixed version.
+3. The catalog of 684 others, read from GitHub at a fixed version.
 4. A new one found on GitHub.
 5. Its own method, if all of those come up empty.
 
@@ -113,7 +113,7 @@ An agent decides for itself whether to open a skill, so it can miss one. Put the
 
 <img src="assets/skill-families.svg" alt="Number of skills in each family" width="100%">
 
-691 in total: 15 bundled and 676 in the library. This is a snapshot from 2026-12-29. Skills you install later still work where the agent can see them.
+699 in total: 15 bundled and 684 in the library. This is a snapshot from 2026-12-29. Skills you install later still work where the agent can see them.
 
 ### Bundled (15)
 
@@ -135,7 +135,7 @@ An agent decides for itself whether to open a skill, so it can miss one. Put the
 | `technical-interview-coach` | Technical interview practice |
 | `uiux-review` | Checks screens for usability and consistency |
 
-### The library (676)
+### The library (684)
 
 Open a family to see its skills. A `*` marks one that only you can start by name. Some need a paid service; Skill Boss asks before using it.
 
@@ -428,7 +428,7 @@ Open a family to see its skills. A `*` marks one that only you can start by name
 </details>
 
 <details>
-<summary><b>Video</b> (51 skills)</summary>
+<summary><b>Video</b> (59 skills)</summary>
 
 **[alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills)**
 
@@ -530,6 +530,44 @@ Open a family to see its skills. A `*` marks one that only you can start by name
 | Skill | What it does |
 |---|---|
 | `video-shotcraft` | Create cinematic product videos from frontend projects or webpages with Remotion, real page… |
+
+**[ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)**
+
+| Skill | What it does |
+|---|---|
+| `mcp-for-blender` | Server that connects an agent to Blender. A tool, not a skill: use it only if no Blender server is connected, and installing it needs a yes. |
+
+**[arjun988/blender-skills](https://github.com/arjun988/blender-skills)**
+
+| Skill | What it does |
+|---|---|
+| `blender-skills` | Pack of Blender skills for modelling, materials, animation, looks and rendering. Its director skill picks the one to use. |
+
+**[mromidev/claude-blender-skills](https://github.com/mromidev/claude-blender-skills)**
+
+| Skill | What it does |
+|---|---|
+| `blender-film` | Realistic cinematic Blender shot: storyboard, physics camera path, night lighting, sound, render. |
+| `blender-forest` | Realistic forest with a car driving through it: scatter system, car rig, render benchmark. |
+| `blender-car-film` | Cinematic story film with a car on a snowy night: set built in Python, snow, hand-held cameras. |
+
+**[composio-community/opencode-skills](https://github.com/composio-community/opencode-skills)**
+
+| Skill | What it does |
+|---|---|
+| `blender-rigging-animation` | Rig a character in Blender and render a simple animation. |
+
+**[Evan1108-Coder/blender-cinematic-modeling-skill](https://github.com/Evan1108-Coder/blender-cinematic-modeling-skill)**
+
+| Skill | What it does |
+|---|---|
+| `blender-cinematic-modeling` | Detailed Blender modelling and reconstruction from references, cinematic lighting, checked with real renders. |
+
+**[krisuuu2/code-animation-skill](https://github.com/krisuuu2/code-animation-skill)**
+
+| Skill | What it does |
+|---|---|
+| `code-animation` | Short animations drawn entirely by code (canvas, WebGL, three.js, Blender) in ten styles. |
 
 </details>
 
@@ -1405,57 +1443,57 @@ endloop
 endfacet
 facet normal 0 0 1
 outer loop
-vertex 48 7 17.9
-vertex 62 7 17.9
-vertex 62 20 17.9
+vertex 48 7 19.6
+vertex 62 7 19.6
+vertex 62 20 19.6
 endloop
 endfacet
 facet normal 0 0 1
 outer loop
-vertex 48 7 17.9
-vertex 62 20 17.9
-vertex 48 20 17.9
+vertex 48 7 19.6
+vertex 62 20 19.6
+vertex 48 20 19.6
 endloop
 endfacet
 facet normal 0 -1 0
 outer loop
 vertex 48 7 3
 vertex 62 7 3
-vertex 62 7 17.9
+vertex 62 7 19.6
 endloop
 endfacet
 facet normal 0 -1 0
 outer loop
 vertex 48 7 3
-vertex 62 7 17.9
-vertex 48 7 17.9
+vertex 62 7 19.6
+vertex 48 7 19.6
 endloop
 endfacet
 facet normal 0 1 0
 outer loop
 vertex 48 20 3
-vertex 48 20 17.9
-vertex 62 20 17.9
+vertex 48 20 19.6
+vertex 62 20 19.6
 endloop
 endfacet
 facet normal 0 1 0
 outer loop
 vertex 48 20 3
-vertex 62 20 17.9
+vertex 62 20 19.6
 vertex 62 20 3
 endloop
 endfacet
 facet normal -1 0 0
 outer loop
 vertex 48 7 3
-vertex 48 7 17.9
-vertex 48 20 17.9
+vertex 48 7 19.6
+vertex 48 20 19.6
 endloop
 endfacet
 facet normal -1 0 0
 outer loop
 vertex 48 7 3
-vertex 48 20 17.9
+vertex 48 20 19.6
 vertex 48 20 3
 endloop
 endfacet
@@ -1463,14 +1501,14 @@ facet normal 1 0 0
 outer loop
 vertex 62 7 3
 vertex 62 20 3
-vertex 62 20 17.9
+vertex 62 20 19.6
 endloop
 endfacet
 facet normal 1 0 0
 outer loop
 vertex 62 7 3
-vertex 62 20 17.9
-vertex 62 7 17.9
+vertex 62 20 19.6
+vertex 62 7 19.6
 endloop
 endfacet
 facet normal 0 0 -1

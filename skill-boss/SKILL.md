@@ -84,6 +84,11 @@ First ask: does footage already exist?
 | New motion or explainer video | `hyperframes:hyperframes` (project already uses Remotion: `remotion-best-practices`) | Script, storyboard, build, render, watch it. |
 | Short in a set style, or an avatar | `animation-skills:minimalistic-graphics` or the named style, `captions`, `heygen-video` (paid) | Same steps. Ask before any paid service. |
 | Translate or dub a video | `heygen-translate` (paid) | Transcribe, translate, add subtitles. |
+| Anything in Blender | `blender-skills`; Blender open with a `blender` MCP server (none connected: `mcp-for-blender`, install only after a yes) | Say what Blender work you cannot run here. |
+| Blender: realistic animated film or shot | `blender-film` (car story: `blender-car-film`; forest: `blender-forest`) | Storyboard, block out, preview render, then the full render. Use the connected server, not the pack's bridge. |
+| Blender: detailed modelling from references | `blender-cinematic-modeling` | Blockout against references first, then detail. |
+| Blender: rig a character and animate it | `blender-rigging-animation` | Apply transforms, armature, weights, keyframes, test the deformation. |
+| Short animation drawn entirely by code | `code-animation` (its kit needs `npm install`: ask first) | Storyboard, render, look at your frames, fix the weakest. |
 
 ### Writing and documents
 

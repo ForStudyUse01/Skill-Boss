@@ -94,3 +94,35 @@ Base: https://raw.githubusercontent.com/remotion-dev/skills/f5a5c35113cc558a1cad
 Base: https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/ab34074c46f78e9bce3ea8455203d5c684f136eb/
 
 - `video-shotcraft`: Create cinematic product videos from frontend projects or webpages with Remotion, real page captures, shot cards, the Ink Press template, beat sync and sound ... [SKILL.md]
+
+## ahujasid/mcp-for-blender
+Base: https://raw.githubusercontent.com/ahujasid/mcp-for-blender/b4b723bbe1f26c3c24ac14802c31eabddc50b0d9/
+
+- `mcp-for-blender`: Server that connects an agent to Blender. A tool, not a skill: use it only if no Blender server is connected, and installing it needs a yes. [README.md]
+
+## arjun988/blender-skills
+Base: https://raw.githubusercontent.com/arjun988/blender-skills/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c/
+
+- `blender-skills`: Pack of Blender skills for modelling, materials, animation, looks and rendering. Its director skill picks the one to use. [.claude/skills/blender-director/SKILL.md]
+
+## mromidev/claude-blender-skills
+Base: https://raw.githubusercontent.com/mromidev/claude-blender-skills/567116bf3514ce0e469c2cb5cb04fa974fca217a/
+
+- `blender-film`: Realistic cinematic Blender shot: storyboard, physics camera path, night lighting, sound, render. [skills/blender-film/SKILL.md]
+- `blender-forest`: Realistic forest with a car driving through it: scatter system, car rig, render benchmark. [skills/blender-forest/SKILL.md]
+- `blender-car-film`: Cinematic story film with a car on a snowy night: set built in Python, snow, hand-held cameras. [skills/blender-car-film/SKILL.md]
+
+## composio-community/opencode-skills
+Base: https://raw.githubusercontent.com/composio-community/opencode-skills/5076f6673e5bf8b1f46dc5e934d1e3dd37250e10/
+
+- `blender-rigging-animation`: Rig a character in Blender and render a simple animation. [skills/blender-rigging-animation/SKILL.md]
+
+## Evan1108-Coder/blender-cinematic-modeling-skill
+Base: https://raw.githubusercontent.com/Evan1108-Coder/blender-cinematic-modeling-skill/526d4a975a0fc5af7f1dbf2678978cc1482df9d0/
+
+- `blender-cinematic-modeling`: Detailed Blender modelling and reconstruction from references, cinematic lighting, checked with real renders. [SKILL.md]
+
+## krisuuu2/code-animation-skill
+Base: https://raw.githubusercontent.com/krisuuu2/code-animation-skill/d597c25f92335f6279645ee58562a5cc60dd5c97/
+
+- `code-animation`: Short animations drawn entirely by code (canvas, WebGL, three.js, Blender) in ten styles. [SKILL.md]
